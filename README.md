@@ -4,7 +4,7 @@ ServeEase connects customers with local service providers (electricians, plumber
 cleaners, appliance technicians and more) through clear availability, reliable
 bookings, status tracking and role-based dashboards.
 
-DevNest.code Full Stack Internship, Project 01. Built by Jai Surya Murari Damerla.
+Built by Jai Surya Murari Damerla.
 
 ## Problem
 Finding a local service still depends on word of mouth and phone calls. Prices,
